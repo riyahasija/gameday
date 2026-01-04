@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="currencyconverter.js" defer></script>
+    <link rel="stylesheet" href="currencyconverter.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    
+   <div id="display">
+    <div id="container">
+    <select class="form-select" id="currency1" name="currency">
+         <option value="">Select your first Country</option>
+    </select>
+    <i class="fa-solid fa-arrow-right-arrow-left"></i>
+    <select class="form-select" id="currency2" name="currency">
+        <option value="">Select your second Country</option>
+    </select>
+    </div>
+   </div>
+   <div id="result">
+    <input type="number" placeholder="Enter your amount" id="number">
+    <button onclick="processData();" id="btn">Submit</button>
+    <div id="text"></div>
+   </div>
+</body>
+</html>

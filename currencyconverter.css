@@ -1,0 +1,68 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 95vh;
+    background-color: rgb(238, 238, 238);
+    flex-direction: column;
+}
+
+#display{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 60%;
+    height: 40%;
+    background-color: rgb(255, 189, 189);
+    border-radius: 10px;
+    flex-direction: column;
+   
+}
+
+#container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    gap:2%;
+    width: 100%;
+    height:100%;
+}
+
+.form-select{
+    display: flex;
+    width:40%;
+    height:18%;
+    font-size: 1.1rem;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    border-radius: 4%;
+}
+
+#result{
+    display: flex;
+    position: relative;
+    top: 50px;
+    flex-direction: column;
+    gap:8px;
+}
+
+#number{
+    display: flex;
+    width:80%;
+    height:30%;
+    font-size: 1.2rem;
+    border-radius: 10px;
+    justify-content: center;
+    align-items: center;
+}
+
+#btn{
+    display: flex;
+    width: 200px;
+    height: 30px;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.2rem;
+}
